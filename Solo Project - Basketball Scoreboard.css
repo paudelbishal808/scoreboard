@@ -1,0 +1,43 @@
+.container{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    background:#003049;
+    color: bisque;
+    padding: 30px;
+    border: 2px solid rgb(216, 97, 97);
+    border-radius: 20px;
+    box-shadow: 0px 0px 1px black;
+    width: 350px;
+}
+.hello{
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    background-color: black;
+    color:#c1121f;
+    text-shadow: 0px 0px 30px white;
+    border-radius: 9px;
+}
+button{
+    margin-top: 10px;
+    background: #003049;
+    padding: 5px;
+    border: 1px solid whitesmoke;
+    color: whitesmoke;
+    border-radius: 3px ;
+
+}
+button:hover{
+    border:2px solid red;
+    box-shadow: 0px 0px 1px red;
+    cursor: pointer;
+}
+#guestp-id , #homep-id{
+  font-size: 30px;
+}
